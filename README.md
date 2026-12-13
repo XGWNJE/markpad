@@ -10,7 +10,6 @@
 [![协议：MIT](https://img.shields.io/badge/license-MIT-2da44e?style=flat-square)](LICENSE)
 [![平台：桌面版 Chrome](https://img.shields.io/badge/platform-Chrome-2563eb?style=flat-square)](#快速开始)
 [![扩展格式：Manifest V3](https://img.shields.io/badge/Manifest-V3-8250df?style=flat-square)](manifest.json)
-[![CI](https://github.com/XGWNJE/wenjeMarkPad/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![English](https://img.shields.io/badge/lang-English-2563eb?style=flat-square)](README.en.md)
 
 [核心能力](#核心能力) · [MCP 管理](#4-mcp-接口管理书签) · [数据备份](#5-数据自助选择备份与同步) · [快速开始](#快速开始) · [快捷键](#快捷键)
@@ -88,8 +87,6 @@ MarkPad 无需构建步骤、无需安装运行时依赖，直接加载仓库即
 ```bash
 npm test
 ```
-
-推送到 GitHub 或提交 PR 时，[CI 工作流](.github/workflows/ci.yml) 会在 Node 24 上执行同一命令。
 
 ## 快捷键
 

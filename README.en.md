@@ -10,7 +10,6 @@ Turn Chrome's new tab page into a clean, tactile bookmark card pad—focused on 
 [![License: MIT](https://img.shields.io/badge/license-MIT-2da44e?style=flat-square)](LICENSE)
 [![Platform: Desktop Chrome](https://img.shields.io/badge/platform-Chrome-2563eb?style=flat-square)](#quick-start)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-8250df?style=flat-square)](manifest.json)
-[![CI](https://github.com/XGWNJE/wenjeMarkPad/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-2563eb?style=flat-square)](README.md)
 
 [Core Capabilities](#core-capabilities) · [MCP Management](#4-manage-bookmarks-via-mcp) · [Self-Directed Backup](#5-self-directed-backup--sync) · [Quick Start](#quick-start) · [Shortcuts](#keyboard-shortcuts)
@@ -88,8 +87,6 @@ Current version: `0.21.3` (defined in [manifest.json](manifest.json)). See the [
 ```bash
 npm test
 ```
-
-The [CI workflow](.github/workflows/ci.yml) runs the same command on Node 24 for every push and pull request.
 
 ## Keyboard Shortcuts
 
