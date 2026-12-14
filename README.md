@@ -47,7 +47,7 @@
 
 ![MCP 接口管理书签：AI Agent 调用内置 markpad MCP 工具体检查重、批量归类建夹、补齐扁平图标，互斥锁护航自动刷新](assets/readme/markpad-mcp.gif)
 
-- **仓库内置全业务 MCP 服务**：只需将 [`mcp/server.mjs`](mcp/server.mjs) 接入 Antigravity、Claude Desktop、Cursor 或 Codex，即可通过 **26 个工具**用自然语言直接管理整个书签库（接入步骤见 [MarkPad MCP 指南](docs/mcp-guide.md)）。
+- **仓库内置全业务 MCP 服务**：只需将 [`mcp/server.mjs`](mcp/server.mjs) 接入 Antigravity、Claude Desktop、Cursor 或 Codex，即可通过 **25 个工具**用自然语言直接管理整个书签库（接入步骤见 [MarkPad MCP 指南](docs/mcp-guide.md)）。
 - **体检、归类、生图与调参一气呵成**：支持全盘查重与空夹体检、单次原子批量建夹与移动、扫描无图标站点按规范生成合规扁平 SVG 并直写，以及读写全部 12 项外观与排版偏好。
 - **编辑互斥锁与自动快照**：MCP 写入期间自动加锁，浏览器面板浮现锁态提示胶囊防止双向冲突（正常点击打开书签和浏览文件夹不受影响）；写入前自动留存磁盘快照，解锁后标签页无感刷新。
 

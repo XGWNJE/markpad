@@ -47,7 +47,7 @@ Turn Chrome's new tab page into a clean, tactile bookmark card pad—focused on 
 
 ![MCP bookmark management: AI Agent auditing duplicates, organizing folders, generating sanitized flat SVG icons, with edit-lock capsule and live refresh](assets/readme/markpad-mcp.gif)
 
-- **Built-in full-lifecycle MCP server**: Connect [`mcp/server.mjs`](mcp/server.mjs) to Antigravity, Claude Desktop, Cursor, or Codex to manage your entire MarkPad setup in natural language through **26 tools** (see the [MarkPad MCP Guide](docs/mcp-guide.md), *in Chinese*).
+- **Built-in full-lifecycle MCP server**: Connect [`mcp/server.mjs`](mcp/server.mjs) to Antigravity, Claude Desktop, Cursor, or Codex to manage your entire MarkPad setup in natural language through **25 tools** (see the [MarkPad MCP Guide](docs/mcp-guide.md), *in Chinese*).
 - **Audit, organize, generate icons & tune preferences**: Detect duplicate URLs and empty folders, run atomic batch reorganizations, scan uncovered sites and write sanitized flat SVG icons directly, and adjust all 12 appearance and typography preferences.
 - **Edit lock & automatic snapshots**: Active MCP writes acquire a lock file and display a lock capsule in the browser UI to prevent conflicting edits (opening bookmarks and browsing folders stay uninterrupted). Every write snapshots your config first and refreshes the tab automatically on unlock.
 

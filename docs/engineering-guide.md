@@ -29,7 +29,7 @@
 | `components/CardNavigation.js` | 网页直接打开、重复操作防护与文件夹动效清理 |
 | `css/` / `icons/` / `assets/` | 样式、应用图标、展示资源；样式分工见[视觉规范](markpad-brand-visual-guide.md#样式维护) |
 | `vendor/` / `scripts/vendor-gsap.mjs` | 内置 GSAP、生成脚本与 UI 图标许可 |
-| `.github/workflows/` / `tests/` / `docs/` | CI 工作流、Node 行为测试与当前专题文档 |
+| `tests/` / `docs/` | Node 行为测试与当前专题文档 |
 
 ## 书签与事件
 
