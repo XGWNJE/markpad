@@ -23,6 +23,7 @@ MarkPad 的 Agent 协作入口。先遵循用户全局规则，再遵循本文�
 | 文档 | 职责 |
 | --- | --- |
 | [README.md](README.md) | 用户入口：定位、功能、安装、快捷键与权限摘要 |
+| [DESIGN.md](DESIGN.md) | 设计入口：品牌视觉与交互摘要、设计文档索引与约束 |
 | [浏览器兼容性](docs/browser-compatibility.md) | 浏览器支持范围、限制与核对依据 |
 | [工程指南](docs/engineering-guide.md) | 架构、存储、工程约束与验证命令 |
 | [触控与图标说明](docs/touch-icon-guide.md) | 卡片交互、图标来源与图标工坊 |
