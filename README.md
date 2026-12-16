@@ -117,7 +117,7 @@ npm test
 
 ## 了解更多
 
-- **专题文档**：[MarkPad MCP 指南](docs/mcp-guide.md) · [触控与图标说明](docs/touch-icon-guide.md) · [品牌与视觉规范](docs/markpad-brand-visual-guide.md) · [工程指南](docs/engineering-guide.md) · [浏览器兼容性](docs/browser-compatibility.md)
+- **专题文档**：[MarkPad MCP 指南](docs/mcp-guide.md) · [触控与图标说明](docs/touch-icon-guide.md) · [设计说明](DESIGN.md) · [品牌与视觉规范](docs/markpad-brand-visual-guide.md) · [工程指南](docs/engineering-guide.md) · [浏览器兼容性](docs/browser-compatibility.md)
 - **仓库结构**：页面入口 [index.html](index.html) / [main.js](main.js) · 后台入口 [background.js](background.js) · MCP 服务 [mcp/](mcp/) · 核心逻辑 [core/](core/) · 界面组件 [components/](components/) · 测试套件 [tests/](tests/) · 协作规范 [AGENTS.md](AGENTS.md)
 
 ## 致谢与引用来源

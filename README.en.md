@@ -117,7 +117,7 @@ All preferences, internal snapshots, and icon caches stay on your device by defa
 
 ## Learn More
 
-- **Guides** *(in Chinese)*: [MarkPad MCP Guide](docs/mcp-guide.md) · [Touch & Icon Guide](docs/touch-icon-guide.md) · [Brand & Visual Guide](docs/markpad-brand-visual-guide.md) · [Engineering Guide](docs/engineering-guide.md) · [Browser Compatibility](docs/browser-compatibility.md)
+- **Guides** *(in Chinese)*: [MarkPad MCP Guide](docs/mcp-guide.md) · [Touch & Icon Guide](docs/touch-icon-guide.md) · [Design Overview](DESIGN.md) · [Brand & Visual Guide](docs/markpad-brand-visual-guide.md) · [Engineering Guide](docs/engineering-guide.md) · [Browser Compatibility](docs/browser-compatibility.md)
 - **Project Layout**: Entry [index.html](index.html) / [main.js](main.js) · Background worker [background.js](background.js) · MCP server [mcp/](mcp/) · Core modules [core/](core/) · UI components [components/](components/) · Tests [tests/](tests/) · Agent rules [AGENTS.md](AGENTS.md)
 
 ## Acknowledgments & References
