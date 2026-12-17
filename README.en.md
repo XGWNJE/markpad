@@ -38,9 +38,9 @@ Turn Chrome's new tab page into a clean, tactile bookmark card pad—focused on 
 
 ### 3. Deep Icon Customization
 
-![Deep icon customization: 99 built-in colorful flat SVG icons plus Icon Studio uploads, background blending, and scale tuning](assets/readme/markpad-icon-studio.gif)
+![Deep icon customization: 99 built-in colorful flat icons plus Icon Studio uploads, background blending, and scale tuning](assets/readme/markpad-icon-studio.gif)
 
-- **99 built-in colorful flat vector icons**: Covers 94 popular websites and 5 folder types, with a one-click toggle between **Built-in First** and **Site Icons Only** (manually chosen icons are always preserved). Unmatched sites fetch and cache icon bytes locally in the background.
+- **99 built-in colorful flat icons (mostly SVG, with transparent PNGs for select items)**: Covers 94 popular websites and 5 folder types, with a one-click toggle between **Built-in First** and **Site Icons Only** (manually chosen icons are always preserved). Unmatched sites fetch and cache icon bytes locally in the background.
 - **Full-control Icon Studio**: Upload PNG, APNG, GIF, JPG, WebP, or sanitized SVG files (scripts and external links are stripped automatically), pick between raw, auto soft-gray, or solid custom backgrounds, and dial in exact content scale—persisted reliably across sync via dual URL and path fingerprints.
 
 ### 4. Manage Bookmarks via MCP
