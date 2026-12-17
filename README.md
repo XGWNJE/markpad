@@ -72,7 +72,7 @@
 
 MarkPad 无需构建步骤、无需安装运行时依赖，直接加载仓库即可使用：
 
-1. 下载并解压本仓库，或运行 `git clone https://github.com/XGWNJE/wenjeMarkPad.git`。
+1. 下载并解压本仓库，或运行 `git clone https://github.com/XGWNJE/markpad.git`。
 2. 在桌面版 Chrome 地址栏打开 `chrome://extensions/`，开启右上角「开发者模式」。
 3. 点击「加载已解压的扩展程序」，选择包含 [manifest.json](manifest.json) 的仓库根目录。
 4. 打开新标签页即可使用；如需工具栏一键收藏，在扩展菜单（拼图图标）中固定 MarkPad。

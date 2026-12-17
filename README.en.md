@@ -72,7 +72,7 @@ Turn Chrome's new tab page into a clean, tactile bookmark card pad—focused on 
 
 MarkPad requires **no Node.js, no build step, and no runtime dependencies** to run as an extension:
 
-1. Download and extract this repository, or run `git clone https://github.com/XGWNJE/wenjeMarkPad.git`.
+1. Download and extract this repository, or run `git clone https://github.com/XGWNJE/markpad.git`.
 2. Open `chrome://extensions/` in desktop Chrome and enable **Developer mode**.
 3. Click **Load unpacked** and select the repository root containing [manifest.json](manifest.json).
 4. Open a new tab to start using MarkPad. Pin it from Chrome's Extensions menu if you want quick toolbar bookmarking.
